@@ -1,4 +1,8 @@
-I enjoy writing some code.
+Hi! 👋
+
+I'm a .NET Web developer and, well... I enjoy writing some code.
+
+
 
 Feel free to connect with me [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/williamtsutumi) 
 
