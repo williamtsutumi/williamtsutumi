@@ -1,6 +1,6 @@
 Hi! 👋
 
-I'm a .NET Web developer and, well... I enjoy writing some code.
+I'm a .NET developer and, well... I enjoy writing some code.
 
 
 
