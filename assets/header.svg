@@ -12,6 +12,6 @@
   <rect width="900" height="260" rx="16" fill="url(#bg)"/>
   <rect x="40" y="200" width="820" height="3" rx="2" fill="url(#accent)"/>
   <text x="450" y="112" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#e6edf3">Hi, I'm William Tsutumi 👋</text>
-  <text x="450" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#8b949e">.NET Developer · I enjoy writing code</text>
+  <text x="450" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#8b949e">.NET Developer</text>
   <text x="450" y="186" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#58a6ff">C# · .NET · Angular · SQL Server · AWS</text>
 </svg>
