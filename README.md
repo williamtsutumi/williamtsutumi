@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/section-projects.svg" alt="Projects" width="300">
+  <img src="./assets/section-projects.svg" alt="Projects" width="600">
 </p>
 
 <table align="center">
@@ -46,7 +46,7 @@
 </table>
 
 <p align="center">
-  <img src="./assets/section-stack.svg" alt="Tech Stack" width="300">
+  <img src="./assets/section-stack.svg" alt="Tech Stack" width="600">
 </p>
 
 <p align="center">
