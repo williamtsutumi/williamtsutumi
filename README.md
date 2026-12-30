@@ -1,13 +1,47 @@
 <p align="center">
-  <h1>Hi, I'm William Tsutumi 👋</h1>
-  <h3>.NET Developer · I enjoy writing code</h3>
-  <p>
-    <a href="https://linkedin.com/in/williamtsutumi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-    <a href="https://github.com/williamtsutumi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  </p>
+  <img src="./assets/header.svg" alt="William Tsutumi — .NET Developer" width="100%">
 </p>
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<p align="center">
+  <a href="https://linkedin.com/in/williamtsutumi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/williamtsutumi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://williamtsutumi.dev"><img src="https://img.shields.io/badge/Website-238636?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <img src="./assets/section-projects.svg" alt="Projects" width="300">
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/williamtsutumi/dotnetplayground-pub">dotnetplayground-pub</a></h3>
+      Public repo for my Reddit clone. Hosted on dotnetplayground.williamtsutumi.dev<br>
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/williamtsutumi/williamtsutumi.github.io">williamtsutumi.github.io</a></h3>
+      A GitHub-like activity calendar, showing my activity across many websites.<br>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/williamtsutumi/angular-passeio-app">angular-passeio-app</a></h3>
+      Modular Angular project.<br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/williamtsutumi/angular-microfrontends">angular-microfrontends</a></h3>
+      Mini Angular Microfrontends project using Module Federation.<br>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/section-stack.svg" alt="Tech Stack" width="300">
+</p>
 
 <p align="center">
   <strong>Backend</strong><br>
@@ -41,35 +75,6 @@
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white">
 </p>
 
-<h2 align="center">📌 Projects</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/williamtsutumi/dotnetplayground-pub">dotnetplayground-pub</a></h3>
-      Public repo for my Reddit clone. Hosted on dotnetplayground.williamtsutumi.dev<br>
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/williamtsutumi/williamtsutumi.github.io">williamtsutumi.github.io</a></h3>
-      A GitHub-like activity calendar, showing my activity across many websites.<br>
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/williamtsutumi/angular-passeio-app">angular-passeio-app</a></h3>
-      Modular Angular project.<br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/williamtsutumi/angular-microfrontends">angular-microfrontends</a></h3>
-      Mini Angular Microfrontends project using Module Federation.<br>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <a href="https://linkedin.com/in/williamtsutumi"><img src="https://img.shields.io/badge/Let's_connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <img src="./assets/footer.svg" alt="Footer" width="100%">
 </p>

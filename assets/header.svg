@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5C2D91"/>
+      <stop offset="100%" stop-color="#239120"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="260" rx="16" fill="url(#bg)"/>
+  <rect x="40" y="200" width="820" height="3" rx="2" fill="url(#accent)"/>
+  <text x="450" y="112" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700" fill="#e6edf3">Hi, I'm William Tsutumi 👋</text>
+  <text x="450" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#8b949e">.NET Developer · I enjoy writing code</text>
+  <text x="450" y="186" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#58a6ff">C# · .NET · Angular · SQL Server · AWS</text>
+</svg>
